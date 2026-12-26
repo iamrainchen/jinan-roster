@@ -29,9 +29,9 @@
 <main class="shell"><div class="heading"><div><h1>八大產業名單</h1><p class="description">填好名單，下載一張可以直接放進 PPT 的圖片。</p></div><div class="stats"><div><strong id="memberCount">47</strong>位夥伴</div><div><strong id="vacancyCount">37</strong>項待引薦</div></div></div>
 <div id="storageWarning" class="notice" hidden>瀏覽器無法自動儲存。離開前請按「匯出資料」保留名單。</div>
 <div class="workspace">
-<aside class="sidebar" aria-label="產業類別"><p class="eyebrow">選擇產業類別</p><nav class="nav-list" id="categoryNav"></nav><button id="categoryOrderButton" class="sidebar-order">調整類別順序 ↕</button><div class="nav-note"><strong>沿用第十二會期名單</strong><br>8 個類別，共 84 個項目<br>姓名留白即顯示「正在等您」</div></aside>
+<aside class="sidebar" aria-label="產業類別"><p class="eyebrow">選擇產業類別</p><nav class="nav-list" id="categoryNav"></nav><button id="categoryOrderButton" class="sidebar-order">調整類別順序 ↕</button><div class="nav-note"><strong>沿用第十二會期名單</strong><br>8 個類別，共 81 個項目<br>姓名留白即顯示「正在等您」</div></aside>
 <section class="panel editor" aria-label="名單編輯"><div class="editor-header"><div class="editor-title"><h2 id="editorTitle">企業服務類</h2><span id="editorCount" class="count"></span></div><p class="description">直接修改姓名與職業，圖片會同步更新。</p></div><div class="column-labels"><span>#</span><span>姓名</span><span>職業／專業</span><span></span></div><div class="rows" id="entries"></div><div class="editor-footer"><button class="add-button" id="addButton">＋ 新增一列</button><div class="editor-tools"><button class="ghost" id="pasteButton">從 Excel 貼上名單</button><button class="ghost" id="entryOrderButton">調整名單順序 ↕</button><small>每類最多 20 列</small></div></div></section>
-<section class="preview-column" aria-label="圖片預覽與下載"><div class="preview-head"><h2>八欄總覽預覽 <span>16:9</span></h2><button id="enlargeButton" class="ghost">放大檢視 ↗</button></div><div class="canvas-stage"><canvas id="preview" width="1920" height="1080" role="img" aria-label="八大產業名單預覽，完整名單見下方文字說明"></canvas></div><div class="preview-meta"><div class="legend"><span><i></i>現有夥伴</span><span class="vacancy"><i></i>待引薦職業</span></div><span>修改即時更新</span></div><div class="panel export-panel"><div class="export-options"><label for="resolution">圖片解析度</label><select id="resolution"><option value="2">4K · 3840 × 2160</option><option value="1">Full HD · 1920 × 1080</option></select></div><button id="downloadButton" class="primary download">下載 PNG 圖片 ↓</button></div><p class="export-caption">下載後，在 PowerPoint 選擇「插入 → 圖片」。<br>圖片含完整背景，適合鋪滿 16:9 投影片。</p><details class="settings"><summary>標題與版面設定</summary><div class="settings-grid"><label class="field full">圖片標題<input id="titleInput" maxlength="50"></label><label class="field">會期<input id="termInput" maxlength="20"></label><label class="field">待引薦文字<input id="vacancyInput" maxlength="10"></label><label class="field">目前類別名稱<input id="categoryTitleInput" maxlength="16"></label><label class="field">類別顏色<input id="colorInput" type="color" style="height:36px;padding:4px;width:100%"></label></div><label class="check"><input type="checkbox" id="showTermInput">在圖片右上角顯示會期</label><div class="settings-bottom"><small>八欄總覽為 16:9，可輸出 4K 圖片</small><button id="restoreButton" class="danger">還原原始名單</button></div></details><div id="layoutWarning" class="notice" style="margin-top:15px" hidden></div></section>
+<section class="preview-column" aria-label="圖片預覽與下載"><div class="preview-head"><h2>八欄總覽預覽 <span>16:9</span></h2><button id="enlargeButton" class="ghost">放大檢視 ↗</button></div><div class="canvas-stage"><canvas id="preview" width="1920" height="1080" role="img" aria-label="八大產業名單預覽，完整名單見下方文字說明"></canvas></div><div class="preview-meta"><div class="legend"><span><i></i>現有夥伴</span><span class="vacancy"><i></i>待引薦職業</span></div><span>修改即時更新</span></div><div class="panel export-panel"><div class="export-options"><label for="resolution">圖片解析度</label><select id="resolution"><option value="2">4K · 3840 × 2160</option><option value="1">Full HD · 1920 × 1080</option></select></div><button id="downloadButton" class="primary download">下載 PNG 圖片 ↓</button></div><p class="export-caption">下載後，在 PowerPoint 選擇「插入 → 圖片」。<br>圖片含完整背景，適合鋪滿 16:9 投影片。</p><details class="settings"><summary>標題與版面設定</summary><div class="settings-grid"><label class="field full">圖片標題<input id="titleInput" maxlength="50"></label><label class="field">會期<input id="termInput" maxlength="20"></label><label class="field">待引薦文字<input id="vacancyInput" maxlength="10"></label><label class="field">目前類別名稱<input id="categoryTitleInput" maxlength="16"></label><label class="field">類別顏色<input id="colorInput" type="color" style="height:36px;padding:4px;width:100%"></label></div><label class="check"><input type="checkbox" id="showTermInput">在圖片右上角顯示會期</label><div class="settings-bottom"><small>八欄總覽為 16:9，可輸出 4K 圖片</small><button id="restoreButton" class="danger">載入網站最新版</button></div></details><div id="layoutWarning" class="notice" style="margin-top:15px" hidden></div></section>
 </div><div class="bottom-bar"><span>資料僅存於此瀏覽器，不會上傳。重要修改請另外「匯出資料」備份。</span><span>來源：金安分會八大產業類別＿第十二會期</span></div><div id="screenReaderRoster"></div>
 </main>
 <input type="file" id="importFile" accept=".json,application/json">
@@ -45,11 +45,206 @@
 'use strict';
 const INITIAL_DATA={
   "version": 1,
+  "professionFillVersion": 1,
+  "categoryNamingVersion": 1,
+  "layout": "columns",
   "title": "金安分會八大產業類別",
   "term": "第十二會期",
-  "showTerm": true,
+  "showTerm": false,
   "vacancyText": "正在等您",
   "categories": [
+    {
+      "id": 7,
+      "title": "活動展演類",
+      "color": "#80AA92",
+      "entries": [
+        {
+          "name": "蕭淑蓉",
+          "profession": "整合行銷"
+        },
+        {
+          "name": "劉耿逢",
+          "profession": "活動策展"
+        },
+        {
+          "name": "邱瑞瑋",
+          "profession": "展場規劃"
+        },
+        {
+          "name": "劉鎧霆",
+          "profession": "活動形象攝影"
+        },
+        {
+          "name": "陳鳳琴",
+          "profession": "波力IP授權"
+        },
+        {
+          "name": "廖郁琪",
+          "profession": "燈光音響工程"
+        },
+        {
+          "name": "殷如蒔",
+          "profession": "客製化餐點"
+        },
+        {
+          "name": "許雯涵",
+          "profession": "網紅主持人"
+        },
+        {
+          "name": "陳炯霖",
+          "profession": "旅行攝影"
+        },
+        {
+          "name": "周聖強",
+          "profession": "國際沙雕師"
+        },
+        {
+          "name": "曹宗瑋",
+          "profession": "花藝師"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "廣告行銷類",
+      "color": "#eeae72",
+      "entries": [
+        {
+          "name": "李佳家",
+          "profession": "數位媒體行銷"
+        },
+        {
+          "name": "陳宥寧",
+          "profession": "網站設計"
+        },
+        {
+          "name": "謝佳恩",
+          "profession": "大圖輸出"
+        },
+        {
+          "name": "陳萬裕",
+          "profession": "廣告招牌"
+        },
+        {
+          "name": "趙翊帆",
+          "profession": "品牌設計"
+        },
+        {
+          "name": "盧允之",
+          "profession": "動態攝影"
+        },
+        {
+          "name": "",
+          "profession": "搜尋引擎優化"
+        },
+        {
+          "name": "",
+          "profession": "廣告投放"
+        },
+        {
+          "name": "",
+          "profession": "文案企劃"
+        },
+        {
+          "name": "",
+          "profession": "媒體採購"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "營建裝修類",
+      "color": "#7B9CA9",
+      "entries": [
+        {
+          "name": "朱世祺",
+          "profession": "商空設計"
+        },
+        {
+          "name": "吳宗恆",
+          "profession": "住家設計"
+        },
+        {
+          "name": "林楷鈞",
+          "profession": "系統傢俱"
+        },
+        {
+          "name": "洪梓承",
+          "profession": "油漆工程"
+        },
+        {
+          "name": "許哲文",
+          "profession": "系統廚具"
+        },
+        {
+          "name": "羅美淇",
+          "profession": "木作工程"
+        },
+        {
+          "name": "張舜文",
+          "profession": "統包工程"
+        },
+        {
+          "name": "顏瑋辰",
+          "profession": "裝潢細清暨環境消毒"
+        },
+        {
+          "name": "",
+          "profession": "景觀設計"
+        },
+        {
+          "name": "",
+          "profession": "拆除清運"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "機電建材類",
+      "color": "#5EAB98",
+      "entries": [
+        {
+          "name": "胡哲維",
+          "profession": "水電承包"
+        },
+        {
+          "name": "練羿岑",
+          "profession": "漏水檢測工程"
+        },
+        {
+          "name": "王博翰",
+          "profession": "冷氣空調"
+        },
+        {
+          "name": "",
+          "profession": "磁磚工程"
+        },
+        {
+          "name": "",
+          "profession": "衛浴設備"
+        },
+        {
+          "name": "",
+          "profession": "弱電工程"
+        },
+        {
+          "name": "",
+          "profession": "電機技師"
+        },
+        {
+          "name": "",
+          "profession": "消防工程"
+        },
+        {
+          "name": "",
+          "profession": "照明設備"
+        },
+        {
+          "name": "",
+          "profession": "太陽能電板"
+        }
+      ]
+    },
     {
       "id": 1,
       "title": "企業服務類",
@@ -93,196 +288,7 @@ const INITIAL_DATA={
         },
         {
           "name": "",
-          "profession": "禮贈品"
-        },
-        {
-          "name": "",
           "profession": "人力資源"
-        },
-        {
-          "name": "",
-          "profession": "數位轉型"
-        },
-        {
-          "name": "",
-          "profession": "自動化流程"
-        }
-      ]
-    },
-    {
-      "id": 2,
-      "title": "營建裝修類",
-      "color": "#7B9CA9",
-      "entries": [
-        {
-          "name": "朱世祺",
-          "profession": "商空設計"
-        },
-        {
-          "name": "吳宗恆",
-          "profession": "住家設計"
-        },
-        {
-          "name": "林楷鈞",
-          "profession": "系統傢俱"
-        },
-        {
-          "name": "洪梓承",
-          "profession": "油漆工程"
-        },
-        {
-          "name": "許哲文",
-          "profession": "系統廚具"
-        },
-        {
-          "name": "羅美淇",
-          "profession": "木作工程"
-        },
-        {
-          "name": "張舜文",
-          "profession": "統包工程"
-        },
-        {
-          "name": "顏瑋辰",
-          "profession": "裝潢細清暨環境消毒"
-        },
-        {
-          "name": "",
-          "profession": "建築師"
-        },
-        {
-          "name": "",
-          "profession": "傢俱業"
-        },
-        {
-          "name": "",
-          "profession": "拆除清運"
-        },
-        {
-          "name": "",
-          "profession": "軟裝設計"
-        },
-        {
-          "name": "",
-          "profession": "景觀設計"
-        }
-      ]
-    },
-    {
-      "id": 3,
-      "title": "機電建材類",
-      "color": "#5EAB98",
-      "entries": [
-        {
-          "name": "胡哲維",
-          "profession": "水電承包"
-        },
-        {
-          "name": "練羿岑",
-          "profession": "漏水檢測工程"
-        },
-        {
-          "name": "王博翰",
-          "profession": "冷氣空調"
-        },
-        {
-          "name": "",
-          "profession": "磁磚工程"
-        },
-        {
-          "name": "",
-          "profession": "衛浴設備"
-        },
-        {
-          "name": "",
-          "profession": "弱電工程"
-        },
-        {
-          "name": "",
-          "profession": "電機技師"
-        },
-        {
-          "name": "",
-          "profession": "空調工程"
-        },
-        {
-          "name": "",
-          "profession": "消防工程"
-        },
-        {
-          "name": "",
-          "profession": "再生能源"
-        },
-        {
-          "name": "",
-          "profession": "照明設備"
-        },
-        {
-          "name": "",
-          "profession": "太陽能電板"
-        },
-        {
-          "name": "",
-          "profession": "軟水設備"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "title": "廣告行銷類",
-      "color": "#D2AF57",
-      "entries": [
-        {
-          "name": "蕭淑蓉",
-          "profession": "整合行銷"
-        },
-        {
-          "name": "劉鎧霆",
-          "profession": "活動形象攝影"
-        },
-        {
-          "name": "李佳家",
-          "profession": "數位媒體行銷"
-        },
-        {
-          "name": "陳宥寧",
-          "profession": "網站設計"
-        },
-        {
-          "name": "劉耿逢",
-          "profession": "活動策展"
-        },
-        {
-          "name": "邱瑞瑋",
-          "profession": "展場規劃"
-        },
-        {
-          "name": "謝佳恩",
-          "profession": "大圖輸出"
-        },
-        {
-          "name": "趙翊帆",
-          "profession": "品牌設計"
-        },
-        {
-          "name": "陳鳳琴",
-          "profession": "波力IP授權"
-        },
-        {
-          "name": "陳萬裕",
-          "profession": "廣告招牌"
-        },
-        {
-          "name": "廖郁琪",
-          "profession": "燈光音響工程"
-        },
-        {
-          "name": "許雯涵",
-          "profession": "網紅主持人"
-        },
-        {
-          "name": "盧允之",
-          "profession": "動態攝影"
         }
       ]
     },
@@ -309,19 +315,27 @@ const INITIAL_DATA={
         },
         {
           "name": "",
-          "profession": "系統整合顧問"
-        },
-        {
-          "name": "",
-          "profession": "管理顧問"
-        },
-        {
-          "name": "",
           "profession": "婚禮顧問"
         },
         {
           "name": "",
           "profession": "品牌顧問"
+        },
+        {
+          "name": "",
+          "profession": "企業教育訓練"
+        },
+        {
+          "name": "",
+          "profession": "簡報表達培訓"
+        },
+        {
+          "name": "",
+          "profession": "業務銷售培訓"
+        },
+        {
+          "name": "",
+          "profession": "領導力教練"
         }
       ]
     },
@@ -347,8 +361,8 @@ const INITIAL_DATA={
           "profession": "健康管理師"
         },
         {
-          "name": "",
-          "profession": "美體美甲美睫"
+          "name": "葉明森",
+          "profession": "草本保健食品"
         },
         {
           "name": "",
@@ -361,45 +375,14 @@ const INITIAL_DATA={
         {
           "name": "",
           "profession": "髮型設計師"
-        }
-      ]
-    },
-    {
-      "id": 7,
-      "title": "活動展演類",
-      "color": "#80AA92",
-      "entries": [
-        {
-          "name": "陳炯霖",
-          "profession": "旅行攝影"
-        },
-        {
-          "name": "殷如蒔",
-          "profession": "客製化餐點"
-        },
-        {
-          "name": "周聖強",
-          "profession": "國際沙雕師"
-        },
-        {
-          "name": "曹宗瑋",
-          "profession": "花藝師"
         },
         {
           "name": "",
-          "profession": "二手車"
+          "profession": "牙醫"
         },
         {
           "name": "",
-          "profession": "中餐廳"
-        },
-        {
-          "name": "",
-          "profession": "國內外旅行社"
-        },
-        {
-          "name": "",
-          "profession": "形象顧問"
+          "profession": "中醫師"
         }
       ]
     },
@@ -430,22 +413,27 @@ const INITIAL_DATA={
         },
         {
           "name": "",
-          "profession": "海外投資"
-        },
-        {
-          "name": "",
           "profession": "家族辦公室"
         },
         {
           "name": "",
           "profession": "企業融資"
+        },
+        {
+          "name": "",
+          "profession": "信託規劃"
+        },
+        {
+          "name": "",
+          "profession": "企業財務顧問"
+        },
+        {
+          "name": "",
+          "profession": "股權規劃"
         }
       ]
     }
-  ],
-  "layout": "columns",
-  "categoryNamingVersion": 1,
-  "professionFillVersion": 1
+  ]
 };
 const STORAGE_KEY='jinan-roster-studio-v1';
 const $=id=>document.getElementById(id);
@@ -462,7 +450,8 @@ function validated(data){
   return {id:keepIds?c.id:i+1,title:data.categoryNamingVersion!==1&&['休閒生活類','休閒生活'].includes(title)?'活動展演類':title,color:c.color,entries:c.entries.map(r=>{if(!r)throw new Error('名單格式不正確。');return {name:str(r.name,30),profession:str(r.profession,80)}})};
  })};
 }
-try{const stored=localStorage.getItem(STORAGE_KEY);if(stored){state=validated(JSON.parse(stored));$('saveState').textContent='已載入上次編輯';}}catch(e){$('storageWarning').hidden=false;}
+const previousDefault={"version":1,"title":"金安分會八大產業類別","term":"第十二會期","showTerm":true,"vacancyText":"正在等您","categories":[{"id":1,"title":"企業服務類","color":"#C87C7F","entries":[{"name":"李赫茗","profession":"律師"},{"name":"洪佑宜","profession":"會計師"},{"name":"何英銘","profession":"包材容器"},{"name":"廖羿為","profession":"國際包裹集運"},{"name":"劉芯怡","profession":"商用不動產"},{"name":"邱相勳","profession":"AI 自動化整合服務"},{"name":"閻培貞","profession":"旅宿協會"},{"name":"","profession":"風水地理"},{"name":"","profession":"包租代管"},{"name":"","profession":"禮贈品"},{"name":"","profession":"人力資源"},{"name":"","profession":"數位轉型"},{"name":"","profession":"自動化流程"}]},{"id":2,"title":"營建裝修類","color":"#7B9CA9","entries":[{"name":"朱世祺","profession":"商空設計"},{"name":"吳宗恆","profession":"住家設計"},{"name":"林楷鈞","profession":"系統傢俱"},{"name":"洪梓承","profession":"油漆工程"},{"name":"許哲文","profession":"系統廚具"},{"name":"羅美淇","profession":"木作工程"},{"name":"張舜文","profession":"統包工程"},{"name":"顏瑋辰","profession":"裝潢細清暨環境消毒"},{"name":"","profession":"建築師"},{"name":"","profession":"傢俱業"},{"name":"","profession":"拆除清運"},{"name":"","profession":"軟裝設計"},{"name":"","profession":"景觀設計"}]},{"id":3,"title":"機電建材類","color":"#5EAB98","entries":[{"name":"胡哲維","profession":"水電承包"},{"name":"練羿岑","profession":"漏水檢測工程"},{"name":"王博翰","profession":"冷氣空調"},{"name":"","profession":"磁磚工程"},{"name":"","profession":"衛浴設備"},{"name":"","profession":"弱電工程"},{"name":"","profession":"電機技師"},{"name":"","profession":"空調工程"},{"name":"","profession":"消防工程"},{"name":"","profession":"再生能源"},{"name":"","profession":"照明設備"},{"name":"","profession":"太陽能電板"},{"name":"","profession":"軟水設備"}]},{"id":4,"title":"廣告行銷類","color":"#D2AF57","entries":[{"name":"蕭淑蓉","profession":"整合行銷"},{"name":"劉鎧霆","profession":"活動形象攝影"},{"name":"李佳家","profession":"數位媒體行銷"},{"name":"陳宥寧","profession":"網站設計"},{"name":"劉耿逢","profession":"活動策展"},{"name":"邱瑞瑋","profession":"展場規劃"},{"name":"謝佳恩","profession":"大圖輸出"},{"name":"趙翊帆","profession":"品牌設計"},{"name":"陳鳳琴","profession":"波力IP授權"},{"name":"陳萬裕","profession":"廣告招牌"},{"name":"廖郁琪","profession":"燈光音響工程"},{"name":"許雯涵","profession":"網紅主持人"},{"name":"盧允之","profession":"動態攝影"}]},{"id":5,"title":"顧問培訓類","color":"#C99362","entries":[{"name":"張睿样","profession":"殯葬業顧問"},{"name":"張森雄","profession":"寵物訓練"},{"name":"周㤄忻","profession":"寵物生命禮儀"},{"name":"","profession":"生命靈數"},{"name":"","profession":"系統整合顧問"},{"name":"","profession":"管理顧問"},{"name":"","profession":"婚禮顧問"},{"name":"","profession":"品牌顧問"}]},{"id":6,"title":"健康美麗類","color":"#7E9CAF","entries":[{"name":"洪岳裕","profession":"物理治療"},{"name":"邱雅鈴","profession":"女性健康物理治療"},{"name":"許宏暐","profession":"美容儀器設備"},{"name":"邱致憲","profession":"健康管理師"},{"name":"","profession":"美體美甲美睫"},{"name":"","profession":"營養師"},{"name":"","profession":"西服服飾業"},{"name":"","profession":"髮型設計師"}]},{"id":7,"title":"活動展演類","color":"#80AA92","entries":[{"name":"陳炯霖","profession":"旅行攝影"},{"name":"殷如蒔","profession":"客製化餐點"},{"name":"周聖強","profession":"國際沙雕師"},{"name":"曹宗瑋","profession":"花藝師"},{"name":"","profession":"二手車"},{"name":"","profession":"中餐廳"},{"name":"","profession":"國內外旅行社"},{"name":"","profession":"形象顧問"}]},{"id":8,"title":"金融保險類","color":"#AD7C95","entries":[{"name":"陳芊妤","profession":"理財投資"},{"name":"曹雅茲","profession":"人壽保險"},{"name":"陳庭漢","profession":"產險"},{"name":"彭欣如","profession":"退休規劃"},{"name":"徐凡雅","profession":"海外理財顧問"},{"name":"","profession":"海外投資"},{"name":"","profession":"家族辦公室"},{"name":"","profession":"企業融資"}]}],"layout":"columns","categoryNamingVersion":1,"professionFillVersion":1};const rosterContent=d=>JSON.stringify({title:d.title,term:d.term,showTerm:d.showTerm,vacancyText:d.vacancyText,categories:d.categories});
+try{const stored=localStorage.getItem(STORAGE_KEY);if(stored){const cached=validated(JSON.parse(stored));if(rosterContent(cached)===rosterContent(validated(previousDefault))){state=clone(INITIAL_DATA);$('saveState').textContent='已載入網站最新版';}else{state=cached;$('saveState').textContent='已載入上次編輯';}}}catch(e){$('storageWarning').hidden=false;}
 function notify(message){$('toast').textContent=message;$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),3200)}
 function checkpoint(){history.push({state:clone(state),selected});if(history.length>40)history.shift();$('undoButton').disabled=false}
 function save(){clearTimeout(saveTimer);$('saveState').textContent='儲存中…';saveTimer=setTimeout(()=>{try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state));$('saveState').textContent='已儲存在此瀏覽器';$('storageWarning').hidden=true}catch(e){$('saveState').textContent='請匯出資料備份';$('storageWarning').hidden=false}},250)}
@@ -540,7 +529,7 @@ $('downloadButton').onclick=async()=>{const b=$('downloadButton');b.disabled=tru
 $('backupButton').onclick=()=>{downloadBlob(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),filename('json'));notify('名單資料已匯出，下次可匯入繼續編輯')};
 $('importButton').onclick=()=>$('importFile').click();
 $('importFile').onchange=async e=>{const file=e.target.files[0];if(!file)return;try{if(file.size>1024*1024)throw new Error('檔案太大，請選擇本工具匯出的 JSON 資料檔。');const incoming=validated(JSON.parse(await file.text()));ask('匯入名單資料？','匯入後會取代目前八個類別的名單。建議先匯出目前資料備份。',()=>{checkpoint();state=incoming;selected=0;renderAll();save();notify('已匯入名單資料')})}catch(error){notify(error instanceof SyntaxError?'檔案不是有效的 JSON，請選擇本工具匯出的資料檔。':error.message)}finally{e.target.value=''}};
-$('restoreButton').onclick=()=>ask('還原第十二會期名單？','目前修改會由原始 PPT 名單取代。還原後仍可按「復原」回到目前版本。',()=>{checkpoint();state=clone(INITIAL_DATA);selected=0;renderAll();save();notify('已還原原始名單')});
+$('restoreButton').onclick=()=>ask('載入網站最新版？','目前瀏覽器的名單會先下載備份，再載入你提供的最新網站名單。',()=>{downloadBlob(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),filename('json'));checkpoint();state=clone(INITIAL_DATA);selected=0;renderAll();save();notify('已載入網站最新版')});
 $('pasteButton').onclick=()=>{$('pasteText').value='';$('pasteError').textContent='';$('replacePaste').checked=false;$('pasteDialog').showModal();$('pasteText').focus()};
 $('applyPaste').onclick=()=>{const lines=$('pasteText').value.split(/\r?\n/).filter(l=>l.trim());const rows=[];for(let i=0;i<lines.length;i++){const cells=lines[i].split('\t');if(cells.length!==2||!cells[1].trim()){$('pasteError').textContent=`第 ${i+1} 行格式不正確。請從 Excel 複製「姓名、職業」兩欄，並填寫職業。`;return}const name=cells[0].trim(),profession=cells[1].trim();if(name.length>30||profession.length>80){$('pasteError').textContent=`第 ${i+1} 行過長，姓名限 30 字，職業限 80 字。`;return}rows.push({name:name===state.vacancyText||name==='正在等您'?'':name,profession})}if(!rows.length){$('pasteError').textContent='請先貼上至少一行名單。';return}const c=state.categories[selected],replace=$('replacePaste').checked;if((replace?0:c.entries.length)+rows.length>20){$('pasteError').textContent='此類別合計超過 20 列。請減少列數，或勾選「取代此類別現有名單」。';return}checkpoint();c.entries=replace?rows:c.entries.concat(rows);$('pasteDialog').close();renderEditor();changed();notify(`已${replace?'取代':'新增'} ${rows.length} 列名單`)};
 let reorderKind='categories',reorderDraft=[],reorderCategory=null;
